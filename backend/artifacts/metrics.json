@@ -1,0 +1,48 @@
+{
+  "source_csv": "/home/heman/.cache/kagglehub/datasets/ziya07/student-emotional-and-psychological-state-dataset/versions/1/psychological_regulation_dataset.csv",
+  "rows_used": 10000,
+  "features_used": [
+    "age",
+    "gender",
+    "academic_year",
+    "department",
+    "attendance",
+    "study_hours",
+    "assignment_load",
+    "exam_pressure",
+    "sleep_hours",
+    "screen_time",
+    "caffeine_intake",
+    "physical_activity",
+    "facial_emotion",
+    "mood_state",
+    "heart_rate",
+    "previous_intervention",
+    "reward_score",
+    "final_state",
+    "social_support",
+    "intervention_response"
+  ],
+  "targets": [
+    "stress_score",
+    "anxiety_score",
+    "stress_level",
+    "anxiety_level"
+  ],
+  "stress_score": {
+    "mae": 0.09183180012231185,
+    "r2": 0.9940534083955204
+  },
+  "anxiety_score": {
+    "mae": 0.06502101420334998,
+    "r2": 0.9958911042879482
+  },
+  "stress_level": {
+    "accuracy": 0.9995,
+    "macro_f1": 0.9989514216801353
+  },
+  "anxiety_level": {
+    "accuracy": 0.9645,
+    "macro_f1": 0.9157631408240059
+  }
+}
