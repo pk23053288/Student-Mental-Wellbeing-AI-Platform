@@ -81,6 +81,10 @@ yarn-error.log*
 artifacts/
 backend/artifacts/
 
+# Data files
+data/
+backend/data/
+
 # Temporary files
 *.tmp
 *.bak
